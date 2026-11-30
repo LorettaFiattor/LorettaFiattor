@@ -50,7 +50,7 @@ An end-to-end automation solution designed to reconcile ERP and Tax Engine trans
 
 **Key Results:**
 
-- 1,000 synthetic transaction lines processed
+- 1,992 synthetic transaction lines processed across ERP and Tax Engine datasets
 - 600 unique invoices reconciled
 - 70% invoice match rate
 - 180 invoices requiring investigation
@@ -61,7 +61,7 @@ An end-to-end automation solution designed to reconcile ERP and Tax Engine trans
 
 *Results are based on synthetic data and do not represent confirmed tax liabilities or realized financial savings.*
 
-*Repository publication in progress.*
+**[View Project Repository](https://github.com/LorettaFiattor/intelligent-indirect-tax-reconciliation)**
 
 ### 02 — [Retail Sales Performance Analytics](https://github.com/LorettaFiattor/retail-sales-performance-powerbi)
 
